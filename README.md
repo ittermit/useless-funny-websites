@@ -51,7 +51,7 @@ A curated list of funny, weird, pointless, and entertaining websites that you pr
 - [Flagpedia](https://flagpedia.net/index): Comprehensive database of world flags with country information and details
 - [GeoTips](https://geotips.net): Educational resource with geography tips for location identification games
 - [Flag Guesser](https://flagguesser.com): Interactive quiz game for testing knowledge of world flags
-
+- [crzy.site](https://crzy.site): A growing collection of absolutely pointless single-page websites. Each one dumber than the last.`r`n
 ## 🙏 Contributing
 
 Open a pull request or an issue. Even small contributions are welcome!
