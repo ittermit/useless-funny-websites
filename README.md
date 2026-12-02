@@ -51,6 +51,7 @@ A curated list of funny, weird, pointless, and entertaining websites that you pr
 - [Flagpedia](https://flagpedia.net/index): Comprehensive database of world flags with country information and details
 - [GeoTips](https://geotips.net): Educational resource with geography tips for location identification games
 - [Flag Guesser](https://flagguesser.com): Interactive quiz game for testing knowledge of world flags
+- [Ant Games](https://antgames.ai/): Free original instant-play browser games with no sign-up, including Scarecrow Smasher (chained iron ball brawler), Bridge Stress Test, Warship Workshop, and Star Against the Dark
 
 ## 🙏 Contributing
 
